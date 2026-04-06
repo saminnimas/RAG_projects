@@ -1,0 +1,12 @@
+[
+  {"id": "p1", "name": "Apple iPhone 13", "price": 599, "description": "A15 Bionic chip, 12MP dual camera, 6.1-inch OLED.", "stock": 12},
+  {"id": "p2", "name": "Apple iPhone 12", "price": 499, "description": "A14 Bionic, 12MP dual camera, 6.1-inch OLED.", "stock": 8},
+  {"id": "p3", "name": "Samsung Galaxy S21", "price": 699, "description": "Exynos/Snapdragon, triple camera system, 8GB RAM.", "stock": 10},
+  {"id": "p4", "name": "Samsung Galaxy A54", "price": 349, "description": "Mid-range with 50MP camera, long battery life.", "stock": 20},
+  {"id": "p5", "name": "Google Pixel 7a", "price": 499, "description": "Tensor G2, excellent low-light camera, clean Android.", "stock": 15},
+  {"id": "p6", "name": "OnePlus Nord N20", "price": 279, "description": "Value midrange, AMOLED display, decent camera for price.", "stock": 18},
+  {"id": "p7", "name": "Xiaomi Redmi Note 12", "price": 199, "description": "Great value, large battery, capable camera for budget.", "stock": 25},
+  {"id": "p8", "name": "Motorola Moto G Power", "price": 159, "description": "Huge battery life, basic cameras, budget-friendly.", "stock": 30},
+  {"id": "p9", "name": "Sony Xperia 10 IV", "price": 449, "description": "Balanced camera quality, compact design.", "stock": 9},
+  {"id": "p10", "name": "Nokia G50", "price": 179, "description": "Reliable build, clean Android, affordable.", "stock": 22}
+]

@@ -1,0 +1,21 @@
+cd .virt/Scripts
+activate
+cd ../..
+
+OR,
+
+cd ../.virt/Scripts
+activate
+cd ../..
+cd RAG_ai_shopping
+
+
+docker run -p 6333:6333 qdrant/qdrant
+
+
+uvicorn api.server:app --reload --port 8000
+
+ENDPOINT CHECKS
+{ 
+"message": "Suggest a good phone over 300" 
+}
